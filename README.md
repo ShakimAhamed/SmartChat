@@ -11,6 +11,22 @@ A clean, fast AI chat application built with React and TypeScript, powered by th
 
 SmartChat is a responsive AI chat interface that connects to Google's Gemini API. It supports multi-turn conversations, remembers context throughout the session, and works on both desktop and mobile.
 
+
+🔗 GitHub Repository: https://github.com/ShakimAhamed/SmartChat
+
+🌐 Live Demo: https://smartchat007.netlify.app
+
+
+---
+
+## 📸 Preview
+
+| Desktop | Mobile | Chat |
+|----------|---------|------|
+| ![desktop](./public/client/Desktop.png) | ![mobile](./public/client/Mobile.png) | ![chat](./public/client/Chat.png) |
+
+---
+
 ## Features
 
 - Multi-turn conversation with full context history
@@ -29,6 +45,17 @@ SmartChat is a responsive AI chat interface that connects to Google's Gemini API
 - **TailwindCSS** for styling
 - **Vite** for fast development and build
 - **Gemini API** for AI responses
+
+---
+
+## 🚀 Deployment
+
+- Frontend: Netlify
+- AI Provider: Google Gemini API
+
+This project is fully deployed as a production-ready frontend AI application.
+
+---
 
 ## Project Structure
 
@@ -85,10 +112,13 @@ The API key is entered at runtime and held only in React component state. It is 
 
 Each user provides their own free Gemini API key.
 
-## Live Demo
 
-🔗 Live demo link coming soon
+## 👨‍💻 Author
 
-## License
+**Shakim Ahamed**
 
-MIT
+Software Engineer
+
+GitHub: https://github.com/ShakimAhamed
+
+---
